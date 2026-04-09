@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ITEM-001",
+    "name": "ThinkPad T14 Gen 2",
+    "category": "Electronics",
+    "price": 1200.50,
+    "description": "Lenovo laptop ideal for business and development.",
+    "stock": 45,
+    "imageUrl": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400&q=80"
+  },
+  {
+    "id": "ITEM-002",
+    "name": "Ergonomic Office Chair",
+    "category": "Furniture",
+    "price": 250.00,
+    "description": "Mesh back adjustable chair for posture support.",
+    "stock": 120,
+    "imageUrl": "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?w=400&q=80"
+  },
+  {
+    "id": "ITEM-003",
+    "name": "MacBook Pro 16-inch",
+    "category": "Electronics",
+    "price": 2499.99,
+    "description": "Apple M2 Pro chip with 16GB RAM and 512GB SSD.",
+    "stock": 15,
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&q=80"
+  },
+  {
+    "id": "ITEM-004",
+    "name": "Standing Desk Dual Motor",
+    "category": "Furniture",
+    "price": 450.00,
+    "description": "Electric height adjustable sitting to standing desk.",
+    "stock": 35,
+    "imageUrl": "https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?w=400&q=80"
+  },
+  {
+    "id": "ITEM-005",
+    "name": "Wireless Noise Cancelling Headphones",
+    "category": "Accessories",
+    "price": 299.99,
+    "description": "Over-ear headphones with 30-hour battery life.",
+    "stock": 80,
+    "imageUrl": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=400&q=80"
+  },
+  {
+    "id": "ITEM-006",
+    "name": "USB-C Hub 8-in-1",
+    "category": "Accessories",
+    "price": 45.99,
+    "description": "Multi-port adapter with HDMI, ethernet, and USB 3.0.",
+    "stock": 200,
+    "imageUrl": "https://images.unsplash.com/photo-1622325324322-263fc1dd934b?w=400&q=80"
+  },
+  {
+    "id": "ITEM-007",
+    "name": "Mechanic Keyboard RGB",
+    "category": "Electronics",
+    "price": 120.00,
+    "description": "Tenkeyless mechanical keyboard with Cherry MX switches.",
+    "stock": 50,
+    "imageUrl": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=400&q=80"
+  },
+  {
+    "id": "ITEM-008",
+    "name": "Logitech MX Master 3S",
+    "category": "Electronics",
+    "price": 99.99,
+    "description": "Advanced wireless mouse with hyper-fast scrolling.",
+    "stock": 65,
+    "imageUrl": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400&q=80"
+  },
+  {
+    "id": "ITEM-009",
+    "name": "Steel Filing Cabinet",
+    "category": "Furniture",
+    "price": 110.50,
+    "description": "3-drawer secure filing mobile cabinet.",
+    "stock": 40,
+    "imageUrl": "https://images.unsplash.com/photo-1506454045584-633de8e76cba?w=400&q=80"
+  },
+  {
+    "id": "ITEM-010",
+    "name": "4K Ultra Wide Monitor",
+    "category": "Electronics",
+    "price": 650.00,
+    "description": "34-inch curved ultra wide monitor for productivity.",
+    "stock": 22,
+    "imageUrl": "https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc?w=400&q=80"
+  },
+  {
+    "id": "ITEM-011",
+    "name": "Desk Lamp with Wireless Charger",
+    "category": "Accessories",
+    "price": 35.00,
+    "description": "LED desk lamp with dimmable light and phone charger.",
+    "stock": 150,
+    "imageUrl": "https://images.unsplash.com/photo-1534073828943-f801091bb18c?w=400&q=80"
+  },
+  {
+    "id": "ITEM-012",
+    "name": "Laptop Stand Aluminum",
+    "category": "Accessories",
+    "price": 25.50,
+    "description": "Ergonomic laptop riser cooling stand.",
+    "stock": 300,
+    "imageUrl": "https://images.unsplash.com/photo-1616423640778-28d1b53229bd?w=400&q=80"
+  },
+  {
+    "id": "ITEM-013",
+    "name": "Whiteboard 4x3 ft",
+    "category": "Office Supplies",
+    "price": 55.00,
+    "description": "Magnetic dry erase whiteboard with aluminum frame.",
+    "stock": 60,
+    "imageUrl": "https://images.unsplash.com/photo-1510672981848-a1c4f1cb5cc2?w=400&q=80"
+  },
+  {
+    "id": "ITEM-014",
+    "name": "Set of 50 Markers",
+    "category": "Office Supplies",
+    "price": 15.99,
+    "description": "Assorted colors thick tip dry erase markers.",
+    "stock": 500,
+    "imageUrl": "https://images.unsplash.com/photo-1583086994738-fcc7af0207fa?w=400&q=80"
+  },
+  {
+    "id": "ITEM-015",
+    "name": "Ergonomic Footrest",
+    "category": "Furniture",
+    "price": 40.00,
+    "description": "Adjustable angle under-desk foot massage rest.",
+    "stock": 75,
+    "imageUrl": "https://images.unsplash.com/photo-1544457070-4cd773b4d71e?w=400&q=80"
+  }
+]

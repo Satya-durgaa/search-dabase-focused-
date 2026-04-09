@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeerostock Inventory Search</title>
+    <meta name="description" content="Search surplus inventory across multiple suppliers.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1>Zeerostock</h1>
+            <p>Search surplus inventory across multiple suppliers instantly.</p>
+        </header>
+
+        <!-- Search Controls -->
+        <section class="search-panel glass-panel">
+            <div class="input-group search-bar">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <input type="text" id="searchInput" placeholder="Search by product name..." autocomplete="off">
+            </div>
+
+            <div class="filters">
+                <div class="input-group">
+                    <label for="categoryFilter">Category</label>
+                    <select id="categoryFilter">
+                        <option value="All">All Categories</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Furniture">Furniture</option>
+                        <option value="Accessories">Accessories</option>
+                        <option value="Office Supplies">Office Supplies</option>
+                    </select>
+                </div>
+                <div class="input-group price-group">
+                    <label>Price Range ($)</label>
+                    <div class="price-inputs">
+                        <input type="number" id="minPrice" placeholder="Min" min="0">
+                        <span>-</span>
+                        <input type="number" id="maxPrice" placeholder="Max" min="0">
+                    </div>
+                    <div id="priceError" class="error-text hidden">Min > Max</div>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-container">
+            <div class="results-header">
+                <h2 id="resultCount">Showing all items</h2>
+            </div>
+            
+            <div id="inventoryList" class="inventory-grid">
+                <!-- Items will be populated here via JS -->
+            </div>
+            
+            <div id="noResults" class="no-results hidden">
+                <div class="glass-panel text-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon large" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>
+                    <h3>No results found</h3>
+                    <p>Try adjusting your search or filters to find what you're looking for.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
